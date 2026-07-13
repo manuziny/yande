@@ -1,5 +1,9 @@
-Build/*
-!Build/.gitkeep
+# Builds
+Build/
+build/
+*.exe
+*.pck
+*.zip
 
 # Godot export templates
 *.tpz
