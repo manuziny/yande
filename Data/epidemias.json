@@ -1,0 +1,68 @@
+{
+	"tema": "Epidemias",
+	"descricao": "Durante sua jornada pela Amazônia Colonial, você investigará como as epidemias afetaram as comunidades indígenas e transformaram sua organização social.",
+	"background": "res://Assets/Backgrounds/EpidemiasBackground.png",
+	"musica": "res://Audio/Epidemias.ogg",
+
+	"perguntas": [
+		{
+			"pergunta": "Você chega a uma aldeia e percebe que muitas pessoas estão doentes. Em poucos dias, a doença também começa a aparecer em comunidades vizinhas.",
+			"alternativas": [
+				"Algumas doenças conseguiam se espalhar rapidamente entre diferentes comunidades.",
+				"A doença atingia apenas uma única aldeia.",
+				"Somente os missionários adoeciam.",
+                "A doença desaparecia sozinha em poucos dias."
+			],
+			"correta": 0,
+			"explicacao": "As epidemias se espalhavam rapidamente pela Amazônia colonial e atingiam diferentes comunidades, causando muitas mortes e transformando a vida das populações indígenas."
+		},
+
+		{
+			"pergunta": "Uma comunidade perdeu muitos de seus moradores por causa da doença. Algum tempo depois, outras pessoas chegaram ao local para ocupar as tarefas que antes eram realizadas pelos que haviam morrido.",
+			"alternativas": [
+				"A redução da população provocou mudanças na forma como o trabalho era organizado.",
+				"As epidemias não causavam nenhuma consequência para o trabalho.",
+				"As comunidades deixavam de produzir qualquer alimento.",
+                "As epidemias afetavam apenas as crianças."
+			],
+			"correta": 0,
+			"explicacao": "As epidemias provocaram uma grande redução da população indígena. Isso trouxe dificuldades para diversas atividades e levou a mudanças na organização do trabalho naquele período."
+		},
+
+		{
+			"pergunta": "Com o avanço da doença, algumas famílias decidiram procurar outros lugares para viver por um tempo ou fugir.",
+			"alternativas": [
+				"As famílias buscavam locais que consideravam mais seguros.",
+				"Todas decidiram mudar porque os rios desapareceram.",
+				"As pessoas queriam apenas conhecer novas regiões.",
+                "A mudança aconteceu porque a floresta deixou de oferecer recursos."
+			],
+			"correta": 0,
+			"explicacao": "Durante as epidemias, algumas comunidades mudaram de lugar para tentar escapar da doença ou encontrar melhores condições para continuar vivendo."
+		},
+
+		{
+			"pergunta": "Durante uma viagem pelos rios da Amazônia, algumas pessoas começaram a apresentar sinais de uma doença. Para tentar evitar que ela se espalhasse, os doentes foram deixados em uma aldeia antes da chegada à cidade. Mesmo assim, pouco tempo depois, novos casos apareceram em outros lugares.",
+			"alternativas": [
+				"A doença conseguiu se espalhar mesmo após a tentativa de impedir sua transmissão.",
+				"A doença desapareceu completamente quando os primeiros doentes foram deixados na aldeia.",
+				"Apenas quem estava na canoa poderia adoecer.",
+                "Os rios impediam que as doenças chegassem a outras comunidades."
+			],
+			"correta": 0,
+			"explicacao": "As autoridades tentaram adotar medidas para impedir que a doença continuasse se espalhando. Porém, essas ações não foram suficientes, e a epidemia alcançou outras aldeias e cidades, causando muitas mortes. Esse episódio mostra como era difícil controlar a varíola na Amazônia colonial."
+		},
+
+		{
+			"pergunta": "Após uma grande epidemia, um viajante passou por várias aldeias da região e percebeu que muitas delas estavam quase vazias. Em algumas, restavam poucas pessoas para manter a comunidade.",
+			"alternativas": [
+				"As epidemias provocaram uma grande redução da população de muitas aldeias.",
+				"As aldeias ficaram vazias porque todos os moradores decidiram se mudar para a cidade.",
+				"As pessoas abandonaram as aldeias apenas para procurar novas plantações.",
+                "As epidemias atingiram somente uma única comunidade."
+			],
+			"correta": 0,
+			"explicacao": "As epidemias de varíola e sarampo causaram a morte de muitas pessoas e deixaram diversas aldeias com poucos habitantes. Em alguns lugares, comunidades inteiras foram profundamente afetadas, mostrando a gravidade desses surtos na Amazônia colonial."
+		}
+	]
+}

@@ -1,0 +1,64 @@
+{
+	"tema": "Missionarios",
+	"descricao": "Conheça o trabalho dos missionários, seus registros, deslocamentos pelos rios e sua atuação durante as epidemias.",
+	"background": "res://Assets/Backgrounds/MissionariosBackground.png",
+	"musica": "res://Audio/Missionarios.ogg",
+
+	"perguntas": [
+		{
+			"pergunta": "Durante uma viagem pela Amazônia colonial, um religioso registra em um caderno o número de pessoas doentes, as dificuldades encontradas e as mudanças que aconteceram na comunidade.",
+			"alternativas": [
+				"O registro dos acontecimentos ajudava a preservar informações sobre aquele período.",
+				"Os registros eram feitos apenas para controlar o comércio.",
+				"Somente soldados escreviam sobre a vida nas comunidades.",
+                "Esses registros não tinham nenhuma utilidade."
+			],
+			"correta": 0,
+			"explicacao": "Alguns missionários registraram acontecimentos importantes vividos pelas comunidades. Esses relatos ajudam os historiadores a compreender melhor a Amazônia colonial."
+		},
+		{
+			"pergunta": "Uma doença grave começou a atingir uma comunidade. Preocupados com a situação, os missionários reuniram as pessoas para que elas pudessem se confessar e participar das cerimônias religiosas antes que a doença se agravasse.",
+			"alternativas": [
+				"Os missionários acreditavam que era importante oferecer assistência religiosa às pessoas durante a epidemia.",
+				"A confissão era realizada apenas para organizar o trabalho da comunidade.",
+				"As cerimônias religiosas aconteciam somente em dias de festa.",
+                "Os missionários deixaram de realizar atividades religiosas durante a epidemia."
+			],
+			"correta": 0,
+			"explicacao": "Durante as epidemias, muitos missionários procuravam oferecer assistência religiosa às pessoas doentes. Como a doença podia se espalhar rapidamente e causar muitas mortes, havia uma preocupação em realizar cerimônias religiosas e administrar os sacramentos aos enfermos antes que eles morressem."
+		},
+		{
+			"pergunta": "Ao chegar a uma comunidade, um missionário reúne os moradores para ensinar a religião cristã.",
+			"alternativas": [
+				"Uma das funções dos missionários era divulgar a religião cristã.",
+				"Os missionários viajavam apenas para realizar comércio.",
+				"Os missionários tinham apenas funções militares.",
+                "Os missionários não conviviam com as comunidades."
+			],
+			"correta": 0,
+			"explicacao": "Os missionários foram enviados para diferentes regiões com o objetivo de divulgar a religião cristã e atuar nas missões."
+		},
+		{
+			"pergunta": "Durante uma viagem pela Amazônia, um missionário percorre diferentes rios para visitar comunidades que ficam distantes umas das outras.",
+			"alternativas": [
+				"Os missionários permaneciam sempre no mesmo lugar.",
+				"As viagens faziam parte do trabalho dos missionários para alcançar diferentes comunidades.",
+				"Os rios eram utilizados apenas para transportar mercadorias.",
+                "Somente soldados podiam viajar pelos rios."
+			],
+			"correta": 1,
+			"explicacao": "Na Amazônia colonial, muitos deslocamentos aconteciam pelos rios. Os missionários viajavam entre diferentes comunidades para realizar suas atividades religiosas e acompanhar as pessoas que viviam nesses locais."
+		},
+		{
+			"pergunta": "Durante uma epidemia, muitos indígenas fugiram para o mato com medo da doença. Preocupados, os missionários enviaram pessoas para procurá-los, pois desejavam que eles recebessem a confissão e outros cuidados religiosos. Em alguns casos, porém, essas pessoas eram encontradas já sem vida.",
+			"alternativas": [
+				"Os missionários procuravam levar assistência religiosa às pessoas doentes, mas muitos indígenas já haviam morrido quando eram encontrados.",
+				"Os missionários procuravam os indígenas apenas para levá-los de volta ao trabalho.",
+				"Os indígenas fugiam apenas para caçar e voltavam logo depois.",
+                "As epidemias não provocavam mudanças na atuação dos missionários."
+			],
+			"correta": 0,
+			"explicacao": "Durante as epidemias, alguns indígenas fugiam para o mato tentando escapar da doença. Os missionários enviavam pessoas para procurá-los, pois desejavam oferecer assistência religiosa aos enfermos. No entanto, em muitos casos, essas pessoas eram encontradas já sem vida, mostrando a gravidade da epidemia e as dificuldades enfrentadas naquele período."
+		}
+	]
+}

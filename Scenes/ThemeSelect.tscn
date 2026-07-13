@@ -1,0 +1,163 @@
+[gd_scene format=3 uid="uid://ckngtqhsu66gr"]
+
+[ext_resource type="Script" uid="uid://dsxdv0pf13hrq" path="res://Scripts/ThemeSelect.gd" id="1_ybp7r"]
+[ext_resource type="Texture2D" uid="uid://dsm4titrrhv5s" path="res://Assets/Backgrounds/ResultBackground.png" id="2_na1yi"]
+[ext_resource type="FontFile" uid="uid://csvg7k76awxpg" path="res://Fonts/daydream_3/Daydream DEMO.otf" id="3_dlceh"]
+[ext_resource type="FontFile" uid="uid://bew5xyniyvs42" path="res://Fonts/minecraft/Minecraft.ttf" id="4_qcyfx"]
+[ext_resource type="Texture2D" uid="uid://cnxvirpbg1jp" path="res://Assets/Complete_UI_Book_Styles_Pack_Free/Complete_UI_Book_Styles_Pack_Free_v1.0/01_TravelBookLite/Sprites/UI_TravelBook_FrameSelect01b.png" id="5_57c58"]
+
+[node name="ThemeSelect" type="Node2D" unique_id=1283064338]
+
+[node name="Control" type="Control" parent="." unique_id=1611805613]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_ybp7r")
+
+[node name="Imagem" type="TextureRect" parent="Control" unique_id=333733279]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -4.0
+offset_right = 1537.0
+offset_bottom = 1020.0
+scale = Vector2(0.74717957, 0.63645715)
+texture = ExtResource("2_na1yi")
+expand_mode = 2
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="Control" unique_id=1666971064]
+layout_mode = 0
+offset_left = 344.0
+offset_top = 176.0
+offset_right = 804.0
+offset_bottom = 240.0
+theme_override_colors/font_color = Color(1, 1, 1, 0.99215686)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 16
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("3_dlceh")
+theme_override_font_sizes/font_size = 30
+text = "Selecione o tema "
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GridContainer" type="GridContainer" parent="Control" unique_id=363107531]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 520.0
+offset_right = 608.0
+offset_bottom = 640.0
+
+[node name="Buttons" type="VBoxContainer" parent="Control" unique_id=566260489]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 432.0
+offset_top = 240.0
+offset_right = 678.5
+offset_bottom = 532.0
+grow_horizontal = 2
+grow_vertical = 2
+accessibility_region = true
+alignment = 1
+
+[node name="Voltar" type="Button" parent="Control" unique_id=118511656]
+layout_mode = 0
+offset_left = 472.0
+offset_top = 520.0
+offset_right = 672.0
+offset_bottom = 580.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_qcyfx")
+theme_override_font_sizes/font_size = 25
+text = "Voltar ao Menu"
+icon = ExtResource("5_57c58")
+flat = true
+autowrap_mode = 3
+icon_alignment = 1
+expand_icon = true
+
+[node name="Epidemias" type="Button" parent="Control" unique_id=1742190759]
+layout_mode = 0
+offset_left = 472.0
+offset_top = 240.0
+offset_right = 672.0
+offset_bottom = 300.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_qcyfx")
+theme_override_font_sizes/font_size = 25
+text = "Epidemias"
+icon = ExtResource("5_57c58")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="Missionarios" type="Button" parent="Control" unique_id=247386751]
+layout_mode = 0
+offset_left = 472.0
+offset_top = 296.0
+offset_right = 672.0
+offset_bottom = 356.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_qcyfx")
+theme_override_font_sizes/font_size = 25
+text = "Missionarios"
+icon = ExtResource("5_57c58")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="Cotidiano" type="Button" parent="Control" unique_id=1899508046]
+layout_mode = 0
+offset_left = 472.0
+offset_top = 352.0
+offset_right = 672.0
+offset_bottom = 412.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_qcyfx")
+theme_override_font_sizes/font_size = 25
+text = "Cotidiano"
+icon = ExtResource("5_57c58")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="Plantas" type="Button" parent="Control" unique_id=1397500947]
+layout_mode = 0
+offset_left = 472.0
+offset_top = 408.0
+offset_right = 672.0
+offset_bottom = 468.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_qcyfx")
+theme_override_font_sizes/font_size = 25
+text = "Plantas"
+icon = ExtResource("5_57c58")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="Todos" type="Button" parent="Control" unique_id=978426077]
+layout_mode = 0
+offset_left = 472.0
+offset_top = 464.0
+offset_right = 672.0
+offset_bottom = 524.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_qcyfx")
+theme_override_font_sizes/font_size = 25
+text = "Todos"
+icon = ExtResource("5_57c58")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[connection signal="pressed" from="Control/Voltar" to="Control" method="_on_voltar_pressed"]
+[connection signal="pressed" from="Control/Voltar" to="Control" method="_on_voltar_button_pressed"]
+[connection signal="pressed" from="Control/Epidemias" to="Control" method="_on_epidemias_pressed"]
+[connection signal="pressed" from="Control/Missionarios" to="Control" method="_on_missionarios_pressed"]
+[connection signal="pressed" from="Control/Cotidiano" to="Control" method="_on_cotidiano_pressed"]
+[connection signal="pressed" from="Control/Plantas" to="Control" method="_on_plantas_pressed"]
+[connection signal="pressed" from="Control/Todos" to="Control" method="_on_todos_pressed"]

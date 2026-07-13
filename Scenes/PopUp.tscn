@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://dverjww00j22a"]
+
+[ext_resource type="Script" uid="uid://iqpfm0oaow46" path="res://Scripts/PopUp.gd" id="1_b72gp"]
+[ext_resource type="FontFile" uid="uid://bew5xyniyvs42" path="res://Fonts/minecraft/Minecraft.ttf" id="1_wqw1u"]
+[ext_resource type="FontFile" uid="uid://csvg7k76awxpg" path="res://Fonts/daydream_3/Daydream DEMO.otf" id="3_yy3dk"]
+[ext_resource type="Texture2D" uid="uid://ci3h2djfct3sf" path="res://Assets/Complete_UI_Book_Styles_Pack_Free/Complete_UI_Book_Styles_Pack_Free_v1.0/01_TravelBookLite/Sprites/UI_TravelBook_Frame01a.png" id="4_b72gp"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b3ctm"]
+bg_color = Color(0.826056, 0.7577036, 0.65648526, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.38431373, 0.21960784, 0.05882353, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+shadow_size = 8
+
+[node name="PopUp" type="Control" unique_id=1631811113]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_b72gp")
+
+[node name="DarkBackground" type="ColorRect" parent="." unique_id=1210944045]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0, 0, 0, 0.23529412)
+
+[node name="Panel" type="Panel" parent="." unique_id=125460444]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 192.0
+offset_top = 96.0
+offset_right = 960.0
+offset_bottom = 544.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_b3ctm")
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel" unique_id=860953722]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 16.0
+offset_right = 744.0
+offset_bottom = 432.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/MarginContainer" unique_id=1126848747]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="FeedbackTitle" type="Label" parent="Panel/MarginContainer/VBoxContainer" unique_id=1373958076]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.38431373, 0.21960784, 0.05882353, 1)
+theme_override_colors/font_outline_color = Color(0.38431373, 0.21960784, 0.05882353, 1)
+theme_override_constants/outline_size = 2
+theme_override_constants/shadow_outline_size = 1
+theme_override_fonts/font = ExtResource("3_yy3dk")
+theme_override_font_sizes/font_size = 40
+text = "Correto!"
+
+[node name="FeedbackText" type="Label" parent="Panel/MarginContainer/VBoxContainer" unique_id=50563113]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_wqw1u")
+theme_override_font_sizes/font_size = 18
+text = "aaaaaaaaaaaaaaaaAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="ContinueButton" type="Button" parent="." unique_id=1038424395]
+layout_mode = 0
+offset_left = 496.0
+offset_top = 488.0
+offset_right = 661.0
+offset_bottom = 536.0
+size_flags_horizontal = 4
+size_flags_vertical = 10
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_wqw1u")
+theme_override_font_sizes/font_size = 20
+text = "Proximo"
+icon = ExtResource("4_b72gp")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[connection signal="pressed" from="ContinueButton" to="." method="_on_continue_button_pressed"]

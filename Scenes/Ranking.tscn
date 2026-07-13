@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://croomt17yscom"]
+
+[ext_resource type="Texture2D" uid="uid://dsm4titrrhv5s" path="res://Assets/Backgrounds/ResultBackground.png" id="1_d4igi"]
+[ext_resource type="Script" uid="uid://uekmybom5vaq" path="res://Scripts/Ranking.gd" id="1_glene"]
+[ext_resource type="FontFile" uid="uid://d2thdm71vyil6" path="res://Fonts/04b_30/04B_30__.TTF" id="2_ln7gr"]
+[ext_resource type="FontFile" uid="uid://bew5xyniyvs42" path="res://Fonts/minecraft/Minecraft.ttf" id="3_glene"]
+[ext_resource type="Texture2D" uid="uid://imjpi5tl34bt" path="res://Assets/Complete_UI_Book_Styles_Pack_Free/Complete_UI_Book_Styles_Pack_Free_v1.0/01_TravelBookLite/Sprites/UI_TravelBook_FrameSelect01a.png" id="4_5spxn"]
+
+[node name="Ranking" type="Control" unique_id=503479853]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_glene")
+
+[node name="Imagem" type="TextureRect" parent="." unique_id=215642903]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -4.0
+offset_right = 1537.0
+offset_bottom = 1020.0
+scale = Vector2(0.74717957, 0.63645715)
+texture = ExtResource("1_d4igi")
+expand_mode = 2
+stretch_mode = 3
+
+[node name="ThemeLabel" type="Label" parent="." unique_id=1731485973]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 296.0
+offset_right = 1152.0
+offset_bottom = 337.0
+grow_horizontal = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("2_ln7gr")
+theme_override_font_sizes/font_size = 40
+text = "Em construcao..."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Menu" type="Button" parent="." unique_id=150707613]
+layout_mode = 0
+offset_left = 448.0
+offset_top = 520.0
+offset_right = 709.0
+offset_bottom = 585.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_glene")
+theme_override_font_sizes/font_size = 20
+text = "Voltar ao Menu"
+icon = ExtResource("4_5spxn")
+icon_alignment = 1
+expand_icon = true
+
+[connection signal="pressed" from="Menu" to="." method="_on_menu_pressed"]

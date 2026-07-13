@@ -1,0 +1,68 @@
+{
+	"tema": "Plantas Amazonicas",
+	"descricao": "Descubra como os povos indígenas conheciam, localizavam e utilizavam diferentes plantas amazônicas durante o período colonial.",
+	"background": "res://Assets/Backgrounds/PlantasBackground.png",
+	"musica": "res://Audio/Plantas.ogg",
+
+	"perguntas": [
+		{
+			"pergunta": "Durante uma viagem pela floresta, um grupo de indígenas chega ao local onde cresce o pau-cravo. Enquanto alguns identificam as árvores corretas, outros retiram cuidadosamente a casca, que depois será preparada.",
+			"alternativas": [
+				"O conhecimento dos povos indígenas sobre a floresta era fundamental para localizar e coletar o pau-cravo.",
+				"O pau-cravo era encontrado apenas em grandes plantações.",
+				"Qualquer pessoa conseguia encontrar a planta sem conhecer a floresta.",
+                "O pau-cravo era retirado somente nas cidades."
+			],
+			"correta": 0,
+			"explicacao": "Os povos indígenas conheciam os caminhos da floresta e sabiam identificar o pau-cravo. Esse conhecimento foi essencial para que essa planta fosse explorada durante o período colonial."
+		},
+
+		{
+			"pergunta": "Durante uma viagem, um morador observa uma área onde várias árvores de cacau foram plantadas próximas umas das outras, facilitando a colheita dos frutos.",
+			"alternativas": [
+				"Ao longo do período colonial, o cultivo do cacau passou a receber incentivo e se expandiu em algumas regiões da Amazônia.",
+				"O cacau era encontrado apenas em outros continentes.",
+				"O cacau não tinha importância para a economia colonial.",
+                "O cacau era utilizado somente como planta ornamental."
+			],
+			"correta": 0,
+			"explicacao": "No período colonial, o cultivo do cacau cresceu na Amazônia e passou a fazer parte das atividades econômicas da região."
+		},
+
+		{
+			"pergunta": "Em uma comunidade, um grupo cultiva tabaco enquanto outro prepara as folhas para que possam ser utilizadas depois da colheita.",
+			"alternativas": [
+				"O tabaco era um dos produtos cultivados na Amazônia colonial e tinha importância econômica.",
+				"O tabaco era utilizado apenas como alimento.",
+				"O tabaco era uma planta desconhecida na região.",
+                "Seu cultivo começou somente no século XIX."
+			],
+			"correta": 0,
+			"explicacao": "O tabaco foi um dos produtos cultivados durante o período colonial e teve importância para a economia da América Portuguesa."
+		},
+
+		{
+			"pergunta": "Durante uma expedição pela floresta, um colonizador percebe que depende da ajuda dos indígenas para encontrar determinadas plantas e seguir pelos caminhos da mata.",
+			"alternativas": [
+				"Os conhecimentos dos povos indígenas sobre a floresta eram fundamentais para localizar plantas e percorrer a região.",
+				"Os colonizadores conheciam melhor a floresta do que os indígenas.",
+				"Não era necessário conhecer a floresta para encontrar as plantas.",
+                "Todas as plantas ficavam próximas às cidades."
+			],
+			"correta": 0,
+			"explicacao": "Os povos indígenas possuíam um amplo conhecimento sobre a floresta amazônica. Eles sabiam onde encontrar diferentes plantas e conheciam os caminhos da mata, conhecimentos que foram fundamentais durante o período colonial."
+		},
+
+		{
+			"pergunta": "Com o passar dos anos, algumas plantas que antes eram encontradas com facilidade passaram a ficar mais difíceis de localizar por causa da exploração constante.",
+			"alternativas": [
+				"A exploração intensa de algumas plantas provocou a diminuição dessas espécies em certas regiões.",
+				"Quanto mais as plantas eram exploradas, mais elas aumentavam naturalmente.",
+				"A exploração das plantas não causava nenhuma mudança na floresta.",
+                "Todas as plantas eram substituídas por outras imediatamente."
+			],
+			"correta": 0,
+			"explicacao": "Durante o período colonial, algumas plantas foram exploradas de forma intensa. Com o tempo, isso contribuiu para que determinadas espécies se tornassem mais escassas em algumas regiões da Amazônia."
+		}
+	]
+}

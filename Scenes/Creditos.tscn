@@ -1,0 +1,126 @@
+[gd_scene format=3 uid="uid://cmhf2w1g8hctt"]
+
+[ext_resource type="Texture2D" uid="uid://w5vok11nyivr" path="res://Assets/Backgrounds/MenuBackground.png" id="1_jegiq"]
+[ext_resource type="Script" uid="uid://dcsrajdty3v7v" path="res://Scripts/Creditos.gd" id="2_iy4jj"]
+[ext_resource type="FontFile" uid="uid://csvg7k76awxpg" path="res://Fonts/daydream_3/Daydream DEMO.otf" id="3_ibmwg"]
+[ext_resource type="FontFile" uid="uid://bew5xyniyvs42" path="res://Fonts/minecraft/Minecraft.ttf" id="4_a502u"]
+[ext_resource type="Texture2D" uid="uid://imjpi5tl34bt" path="res://Assets/Complete_UI_Book_Styles_Pack_Free/Complete_UI_Book_Styles_Pack_Free_v1.0/01_TravelBookLite/Sprites/UI_TravelBook_FrameSelect01a.png" id="5_ibmwg"]
+
+[node name="Creditos" type="Node2D" unique_id=1631563016]
+
+[node name="Control" type="Control" parent="." unique_id=364652444]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="TextureRect" type="TextureRect" parent="Control" unique_id=815433841]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_jegiq")
+expand_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=749327317]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.4862745)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control" unique_id=626444402]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 72.0
+offset_right = 1024.0
+offset_bottom = 624.0
+script = ExtResource("2_iy4jj")
+
+[node name="Titulo" type="Label" parent="Control/VBoxContainer" unique_id=1901104285]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("3_ibmwg")
+theme_override_font_sizes/font_size = 42
+text = "Yande
+"
+
+[node name="Desenvolvimento" type="Label" parent="Control/VBoxContainer" unique_id=1610870949]
+layout_mode = 2
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("4_a502u")
+theme_override_font_sizes/font_size = 25
+text = "Desenvolvimento
+Ana Carolina Lobo
+
+
+
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Orientacao" type="Label" parent="Control/VBoxContainer" unique_id=1685689822]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_a502u")
+theme_override_font_sizes/font_size = 25
+text = "Orientacao
+Prof.
+
+
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="Control/VBoxContainer" unique_id=1285751205]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_a502u")
+theme_override_font_sizes/font_size = 25
+text = "Disciplina
+
+
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="Control/VBoxContainer" unique_id=1872732957]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_a502u")
+theme_override_font_sizes/font_size = 25
+text = "Ferramentas
+Godot Engine
+Aseprite
+
+
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="Control/VBoxContainer" unique_id=308745110]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_a502u")
+theme_override_font_sizes/font_size = 25
+text = "Muito obrigado por jogar!
+
+
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Menu" type="Button" parent="." unique_id=705401571]
+offset_left = 40.0
+offset_top = 56.0
+offset_right = 224.0
+offset_bottom = 112.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_a502u")
+theme_override_font_sizes/font_size = 20
+text = "Voltar"
+icon = ExtResource("5_ibmwg")
+icon_alignment = 1
+expand_icon = true
+
+[connection signal="pressed" from="Menu" to="Control/VBoxContainer" method="_on_menu_pressed"]

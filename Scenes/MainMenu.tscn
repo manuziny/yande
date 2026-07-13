@@ -1,0 +1,106 @@
+[gd_scene format=3 uid="uid://dbsh5jcqotghb"]
+
+[ext_resource type="Script" uid="uid://b5vdbdis6b6nr" path="res://Scripts/MainMenu.gd" id="1_tt5f1"]
+[ext_resource type="Texture2D" uid="uid://w5vok11nyivr" path="res://Assets/Backgrounds/MenuBackground.png" id="2_df05h"]
+[ext_resource type="FontFile" uid="uid://csvg7k76awxpg" path="res://Fonts/daydream_3/Daydream DEMO.otf" id="2_ghw46"]
+[ext_resource type="FontFile" uid="uid://bew5xyniyvs42" path="res://Fonts/minecraft/Minecraft.ttf" id="3_df05h"]
+[ext_resource type="Texture2D" uid="uid://cnxvirpbg1jp" path="res://Assets/Complete_UI_Book_Styles_Pack_Free/Complete_UI_Book_Styles_Pack_Free_v1.0/01_TravelBookLite/Sprites/UI_TravelBook_FrameSelect01b.png" id="5_8um5k"]
+
+[node name="MainMenu" type="Node2D" unique_id=38303432]
+
+[node name="Control" type="Control" parent="." unique_id=468027108]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 1.0
+offset_top = 4.0
+offset_right = 1152.0
+offset_bottom = 655.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("1_tt5f1")
+
+[node name="Background" type="TextureRect" parent="Control" unique_id=362889247]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -1.0
+offset_right = -3.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_df05h")
+expand_mode = 1
+
+[node name="Title" type="Label" parent="Control" unique_id=2081797488]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -272.5
+offset_top = -145.5
+offset_right = 280.5
+offset_bottom = 17.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/outline_size = 17
+theme_override_fonts/font = ExtResource("2_ghw46")
+theme_override_font_sizes/font_size = 100
+text = "Yande"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Buttons" type="VBoxContainer" parent="Control" unique_id=355729423]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -222.5
+offset_top = -391.0
+offset_right = 222.5
+grow_horizontal = 2
+grow_vertical = 0
+accessibility_region = true
+alignment = 1
+
+[node name="Jogar" type="Button" parent="Control/Buttons" unique_id=1598792873]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_df05h")
+theme_override_font_sizes/font_size = 50
+text = "Jogar"
+icon = ExtResource("5_8um5k")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="Ranking" type="Button" parent="Control/Buttons" unique_id=51877672]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_df05h")
+theme_override_font_sizes/font_size = 50
+text = "Ranking"
+icon = ExtResource("5_8um5k")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="Creditos" type="Button" parent="Control/Buttons" unique_id=1383824268]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_df05h")
+theme_override_font_sizes/font_size = 50
+text = "Creditos"
+icon = ExtResource("5_8um5k")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[connection signal="pressed" from="Control/Buttons/Jogar" to="Control" method="_on_play_button_pressed"]
+[connection signal="pressed" from="Control/Buttons/Jogar" to="Control" method="_on_jogar_pressed"]
+[connection signal="pressed" from="Control/Buttons/Ranking" to="Control" method="_on_ranking_pressed"]
+[connection signal="pressed" from="Control/Buttons/Creditos" to="Control" method="_on_creditos_pressed"]

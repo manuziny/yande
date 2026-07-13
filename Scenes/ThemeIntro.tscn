@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://dss5c7jmlkb6d"]
+
+[ext_resource type="Script" uid="uid://ccut83l56lwgc" path="res://Scripts/ThemeIntro.gd" id="1_0v72a"]
+[ext_resource type="FontFile" uid="uid://bew5xyniyvs42" path="res://Fonts/minecraft/Minecraft.ttf" id="2_0v72a"]
+[ext_resource type="Texture2D" uid="uid://bx2ggryhdp18l" path="res://Assets/Backgrounds/IntroBackground.png" id="2_jqtuq"]
+[ext_resource type="FontFile" uid="uid://csvg7k76awxpg" path="res://Fonts/daydream_3/Daydream DEMO.otf" id="3_17jua"]
+[ext_resource type="Texture2D" uid="uid://imjpi5tl34bt" path="res://Assets/Complete_UI_Book_Styles_Pack_Free/Complete_UI_Book_Styles_Pack_Free_v1.0/01_TravelBookLite/Sprites/UI_TravelBook_FrameSelect01a.png" id="3_jqtuq"]
+[ext_resource type="FontFile" uid="uid://dqbhn7xdeah1u" path="res://Fonts/ari_w9500/ari-w9500-condensed-display.ttf" id="4_17jua"]
+
+[node name="ThemeIntro" type="Node2D" unique_id=1201980782]
+
+[node name="Control" type="Control" parent="." unique_id=6113710]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+script = ExtResource("1_0v72a")
+
+[node name="Background" type="TextureRect" parent="Control" unique_id=293907790]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_jqtuq")
+expand_mode = 2
+
+[node name="DarkOverlay" type="ColorRect" parent="Control" unique_id=1469441023]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.1764706)
+
+[node name="TitleLabel" type="Label" parent="Control" unique_id=1097570900]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 208.0
+offset_bottom = 257.0
+grow_horizontal = 2
+theme_override_colors/font_outline_color = Color(0.19607843, 0.11764706, 0.047058824, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_17jua")
+theme_override_font_sizes/font_size = 30
+text = "EPIDEMIAS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DescriptionLabel" type="Label" parent="Control" unique_id=267585589]
+layout_mode = 0
+offset_left = 256.0
+offset_top = 240.0
+offset_right = 880.0
+offset_bottom = 416.0
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_17jua")
+theme_override_font_sizes/font_size = 25
+text = "abaubauabuabauabaiashaisjjbauabaiashaisjjjjjjjjjjjaioskaoskaosaoskaoskaoskaosmasokaobaubauabuabauabaiashaisjjjjjjjjjjjaioskaoskaosaoskaoskaoskdjaidjdabaubauabuabauabaia"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Inicar" type="Button" parent="Control" unique_id=1550193124]
+layout_mode = 0
+offset_left = 496.0
+offset_top = 424.0
+offset_right = 646.0
+offset_bottom = 464.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_0v72a")
+theme_override_font_sizes/font_size = 20
+text = "Iniciar"
+icon = ExtResource("3_jqtuq")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Voltar" type="Button" parent="Control" unique_id=1514867088]
+layout_mode = 0
+offset_left = 496.0
+offset_top = 472.0
+offset_right = 648.0
+offset_bottom = 512.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_0v72a")
+theme_override_font_sizes/font_size = 20
+text = "Voltar ao Menu"
+icon = ExtResource("3_jqtuq")
+icon_alignment = 1
+expand_icon = true
+
+[connection signal="pressed" from="Control/Inicar" to="Control" method="_on_start_button_pressed"]
+[connection signal="pressed" from="Control/Voltar" to="Control" method="_on_back_button_pressed"]

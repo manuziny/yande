@@ -1,0 +1,64 @@
+{
+	"tema": "Cotidiano",
+	"descricao": "Explore o cotidiano das comunidades indígenas, suas atividades, conhecimentos e formas de deslocamento pela Amazônia.",
+	"background": "res://Assets/Backgrounds/CotidianoBackground.png",
+	"musica": "res://Audio/Cotidiano.ogg",
+
+	"perguntas": [
+		{
+			"pergunta": "Durante uma visita a uma comunidade indígena, você percebe que algumas pessoas saem cedo para pescar, outras cuidam das plantações e outras preparam os alimentos que serão compartilhados ao longo do dia.",
+			"alternativas": [
+				"Cada pessoa realizava atividades diferentes que contribuíam para a vida da comunidade.",
+				"Apenas uma pessoa era responsável por todas as tarefas.",
+				"A alimentação dependia somente da caça.",
+                "As atividades eram realizadas apenas em dias de festa."
+			],
+			"correta": 0,
+			"explicacao": "No cotidiano das comunidades indígenas, diferentes pessoas desempenhavam atividades importantes, como a pesca, o cultivo e o preparo dos alimentos. Essas tarefas garantiam a sobrevivência da comunidade e faziam parte da vida diária."
+		},
+		{
+			"pergunta": "Um grupo parte de canoa para percorrer os rios da região. Durante a viagem, algumas pessoas remam enquanto outras orientam o caminho até o destino.",
+			"alternativas": [
+				"A navegação pelos rios fazia parte do cotidiano e exigia conhecimentos sobre os caminhos da região.",
+				"Os rios eram usados apenas para passeios.",
+				"Qualquer pessoa podia navegar sem conhecer o percurso.",
+                "As canoas eram utilizadas apenas em períodos de guerra."
+			],
+			"correta": 0,
+			"explicacao": "Os rios eram os principais caminhos da Amazônia. Conhecer a navegação e saber conduzir as embarcações era fundamental para o deslocamento e para diversas atividades do cotidiano."
+		},
+		{
+			"pergunta": "Durante uma viagem pelos rios da Amazônia, um grupo utiliza canoas para transportar alimentos e visitar outras comunidades.",
+			"alternativas": [
+				"Os rios eram importantes meios de transporte e comunicação entre as comunidades.",
+				"As canoas eram utilizadas apenas para pescarias ocasionais.",
+				"Os rios tinham pouca importância para a vida das comunidades.",
+                "Somente os colonizadores utilizavam embarcações."
+			],
+			"correta": 0,
+			"explicacao": "Os rios eram fundamentais para a locomoção, a troca de conhecimentos e o transporte de pessoas e alimentos entre as comunidades indígenas."
+		},
+		{
+			"pergunta": "Antes de iniciar uma viagem para coletar produtos da floresta, os mais experientes explicam aos mais jovens qual caminho seguir e quais cuidados devem tomar durante o percurso.",
+			"alternativas": [
+				"Os conhecimentos eram compartilhados entre as gerações por meio da convivência e da experiência.",
+				"Apenas os visitantes aprendiam sobre a floresta.",
+				"Os caminhos eram escolhidos por sorte.",
+                "Ninguém ensinava essas informações aos mais jovens."
+			],
+			"correta": 0,
+			"explicacao": "Muitos conhecimentos eram transmitidos entre as gerações. Assim, os mais jovens aprendiam, na prática, como viver na floresta, navegar pelos rios e utilizar os recursos da natureza."
+		},
+		{
+			"pergunta": "Durante uma expedição pela floresta, um grupo chega ao local onde será feita a coleta de um produto conhecido por seu valor. Antes de começar o trabalho, os mais experientes mostram quais árvores devem ser utilizadas e como retirar apenas a parte necessária, sem derrubá-las.",
+			"alternativas": [
+				"A coleta exigia conhecimentos específicos sobre a floresta e sobre a forma correta de utilizar seus recursos.",
+				"Todas as árvores eram cortadas da mesma maneira.",
+				"O trabalho podia ser realizado sem conhecer a floresta.",
+                "Os produtos eram encontrados apenas nas margens das cidades."
+			],
+			"correta": 0,
+			"explicacao": "Os povos indígenas conheciam profundamente a floresta e sabiam identificar as espécies utilizadas no dia a dia. Esse conhecimento era essencial para atividades como a coleta de produtos da floresta e foi fundamental também para a exploração desses recursos durante o período colonial."
+		}
+	]
+}
